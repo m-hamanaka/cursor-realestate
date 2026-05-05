@@ -18,7 +18,7 @@ export function Newsletter() {
           aria-hidden="true"
           className="pointer-events-none absolute inset-0 -z-10 opacity-50"
           style={{
-            backgroundImage: "url('/figma/pattern.png')",
+            backgroundImage: "url('/figma/pattern.webp')",
             backgroundSize: "100px 100px",
             backgroundRepeat: "repeat",
           }}
@@ -57,7 +57,7 @@ export function Newsletter() {
           {/* 右側: 3Dレンダリング画像 */}
           <div className="relative h-[300px] w-full shrink-0 md:h-[400px] lg:h-[479px] lg:w-[522px]">
             <Image
-              src="/figma/newsletter-3d.png"
+              src="/figma/newsletter-3d.webp"
               alt="3Dレンダリングされた住宅"
               fill
               className="object-contain object-right"

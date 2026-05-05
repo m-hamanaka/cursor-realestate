@@ -3,19 +3,19 @@ import Image from "next/image";
 // 物件カードのデータ
 const projects = [
   {
-    image: "/figma/project1.png",
+    image: "/figma/project1.webp",
     title: "ソラリス・ヴィラズ",
     description: "開放感のある空間設計と、穏やかな街並みに寄り添うレジデンス。",
     rating: 4.84,
   },
   {
-    image: "/figma/project2.png",
+    image: "/figma/project2.webp",
     title: "ミラージュ・レジデンス",
     description: "洗練されたデザインと快適な暮らしを両立した、上質な住まい。",
     rating: 4.83,
   },
   {
-    image: "/figma/project3.png",
+    image: "/figma/project3.webp",
     title: "グランフォレスト・ハウス",
     description: "自然のぬくもりとモダンな暮らしが調和する、ゆとりある邸宅。",
     rating: 4.83,

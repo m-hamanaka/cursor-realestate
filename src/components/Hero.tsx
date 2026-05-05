@@ -18,7 +18,7 @@ export function Hero() {
           aria-hidden="true"
           className="pointer-events-none absolute inset-0 -z-10 opacity-50"
           style={{
-            backgroundImage: "url('/figma/pattern.png')",
+            backgroundImage: "url('/figma/pattern.webp')",
             backgroundSize: "100px 100px",
             backgroundRepeat: "repeat",
           }}
@@ -63,7 +63,7 @@ export function Hero() {
           {/* 右側: 建物画像 */}
           <div className="relative h-[300px] w-full shrink-0 md:h-[420px] lg:h-[550px] lg:w-[648px]">
             <Image
-              src="/figma/hero.png"
+              src="/figma/hero.webp"
               alt="モダンな住宅のイメージ"
               fill
               className="object-contain object-right"

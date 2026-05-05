@@ -63,7 +63,7 @@ export function About() {
           {/* 右側: 画像 */}
           <div className="relative h-[400px] w-full overflow-hidden rounded-[8px] lg:h-[577px]">
             <Image
-              src="/figma/about.png"
+              src="/figma/about.webp"
               alt="不動産取引のスタッフ"
               fill
               className="object-cover"
