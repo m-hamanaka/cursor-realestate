@@ -39,6 +39,9 @@ yarn-error.log*
 # Claude Code のローカル設定
 .claude/
 
+# ~/.gitignore_global で package.json が除外されているのでこのリポジトリでは追跡する
+!package.json
+
 # typescript
 *.tsbuildinfo
 next-env.d.ts
